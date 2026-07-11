@@ -23,7 +23,7 @@ A program running on an ESP32 board:
 
 1. Install the **esp32** board package in the Arduino IDE (Boards Manager).
 2. Select board **ESP32 Dev Module** and the correct COM port.
-3. Upload `esp32_blink_serial.ino`.
+3. Upload `esp32_main.ino`.
 4. Open the Serial Monitor and set it to **115200 baud**.
 
 You should see the LED blinking and `packet #1, #2, #3...` in the monitor.
